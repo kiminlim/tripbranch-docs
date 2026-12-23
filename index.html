@@ -36,7 +36,7 @@ h1 { font-size: 36px; line-height: 1.25; margin: 0 0 14px; letter-spacing: -0.02
 .lead { font-size: 17px; color: var(--muted); margin: 0; max-width: 640px; }
 .stack { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
 .stack li { font-size: 13px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: var(--panel); }
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 48px 0 0; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 48px 0 0; }
 .card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg); transition: background .15s, border-color .15s; }
 .card:hover { background: var(--card-hover); border-color: var(--c); }
 .card .bar { height: 5px; background: var(--c); }
@@ -75,26 +75,15 @@ footer { margin: 56px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line);
       <div class="foot"><a href="api/">명세 보기 →</a></div>
     </article>
 
-    <article class="card" style="--c: var(--db)">
-      <div class="bar"></div>
-      <a class="body" href="db/">
-        <p class="kind">Database</p>
-        <h2>테이블 명세서</h2>
-        <p class="num">테이블 26개 · 컬럼 293개</p>
-        <p>컬럼마다 타입, 키, 제약조건, 설명을 적고 테이블마다 인덱스와 관계를 정리했습니다.</p>
-      </a>
-      <div class="foot"><a href="db/">명세서 보기 →</a><a class="dl" href="db/table-spec.pdf" download>PDF <span class="size">2.1MB</span></a></div>
-    </article>
-
     <article class="card" style="--c: var(--erd)">
       <div class="bar"></div>
       <a class="body" href="db/erd.svg">
         <p class="kind">Diagram</p>
         <h2>ERD</h2>
-        <p class="num">4개 영역</p>
+        <p class="num">테이블 26개, 4개 영역</p>
         <p>장소 데이터, 대화 세션, 사용자, 독립 테이블로 나눠 테이블 사이의 관계와 개수 관계를 그렸습니다.</p>
       </a>
-      <div class="foot"><a href="db/erd.svg">관계도 보기 →</a><a class="dl" href="db/erd.png" download>PNG <span class="size">721KB</span></a></div>
+      <div class="foot"><a href="db/erd.svg">관계도 보기 →</a></div>
     </article>
   </section>
 
